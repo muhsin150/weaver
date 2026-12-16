@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "232268100352",
+    "project_id": "chentic",
+    "storage_bucket": "chentic.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:232268100352:android:5969a0ca562946e21cf9e5",
+        "android_client_info": {
+          "package_name": "com.weaveapp.weave"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "232268100352-6djr32t1o73ic0q0h084lrsd3kag05rc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.weaveapp.weave",
+            "certificate_hash": "19b111b024a9b46ee1d7ec4543b3e4d13d99382e"
+          }
+        },
+        {
+          "client_id": "232268100352-bi5tt0d9gsgli44gm3s3e5ngk9r4leg9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByiKzYVq0omIJkEuOPoux_JfvclywhQRU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "232268100352-bi5tt0d9gsgli44gm3s3e5ngk9r4leg9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
